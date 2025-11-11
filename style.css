@@ -1,0 +1,424 @@
+body{
+    background-color: rgb(18, 16, 16);
+    color: aliceblue;
+}
+.nav1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+.loo{
+    color: #fff;
+    padding-right: 300px;
+}
+.link a{
+text-decoration: none;
+margin: 20px; 
+padding: 0;
+gap:  50px;
+color: #fff;
+}
+
+.label p{
+    font-size: small;
+}
+
+
+.label{
+    padding: 10px;
+    background-color: rgb(15, 2, 27);
+    width: fit-content;
+    margin-left: 600px;
+}
+
+.label button{
+    border-radius: 14px;
+    background-color: rgb(85, 85, 244);
+    padding: 12px;
+    border: 188px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.nav2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+.loo2{
+    color: #fff;
+    padding-right: 300px;
+}
+.link2 a{
+text-decoration: none;
+margin: 20px; ;
+padding: 0;
+gap:  50px;
+color: #fff;
+}
+.label2{
+    padding: 10px;
+    background-color: rgb(15, 2, 27);
+    width: fit-content;
+    margin-left: 200px;
+}
+.label2 p{ 
+padding-top: 30px ;
+}
+.label2 button{
+    border-radius: 14px;
+    background-color: rgb(85, 85, 244);
+    border: 188px;
+    padding: 12px 6px;
+}
+.la1{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.la2{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.la3{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.la4{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.la5{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.la6{
+display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+
+
+
+
+
+.nav3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+.loo3{
+    color: #fff;
+    padding-right: 300px;
+}
+.link3 a{
+text-decoration: none;
+margin: 20px; ;
+padding: 0;
+gap:  50px;
+color: #fff;
+}
+
+.row{
+display: grid;
+grid-template-columns: auto auto;
+gap: 30px;
+   
+}
+.button{
+ border-radius: 6px;
+}
+
+
+
+
+
+
+
+
+.nav4{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    margin-left: 360px;
+}
+.loo4{
+    color: #fff;
+    padding-right: 300px;
+}
+.link4 a{
+margin: 20px; 
+padding: 0;
+gap:  5px;
+color: blue;
+
+}
+
+.label4{
+padding: 10px;
+    background-color: rgb(15, 2, 27);
+    width: fit-content;
+}
+
+.label4 button{
+border-radius: 14px;
+    background-color: rgb(85, 85, 244);
+    padding: 12px;
+    border: 188px;
+}
+.la{
+    display: flex;
+flex-direction: column;
+gap: 5px;
+}
+
+.map{
+    background-color: rgb(3, 3, 43);
+width: fit-content;
+margin-right: 20px;
+}
+
+.mmm1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.all{
+    background-color: rgb(2, 2, 48);
+}
+
+
+
+
+
+
+
+
+.nav5{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+.loo5{
+    color: #fff;
+    padding-right: 300px;
+}
+.link5 a{
+margin: 20px; 
+padding: 0;
+gap:  5px;
+text-decoration: none;
+color: aliceblue;
+}
+.main_card{
+    display: flex;
+}
+.card1{
+    border-style: solid;
+    margin-left: 20;
+margin-right: 30px;
+background-color: rgb(3, 3, 27);
+ border: none;
+}
+.card2{
+    border-style: solid;
+    margin-left: 20;
+    margin-right: 30px;
+
+background-color: rgb(3, 3, 27);
+ border: none;
+}
+.card3{
+    border-style: solid;
+    margin-left: 20;
+    margin-right: 30px; 
+    background-color: rgb(3, 3, 27);
+ border: none;
+}
+
+
+
+
+.nav6{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+}
+.loo6{
+    color: #fff;
+    padding-right: 300px;
+}
+.link6 a{
+margin: 20px; 
+padding: 0;
+gap:  5px;
+text-decoration: none;
+color: aliceblue;
+}
+.main_cardd{
+    display: flex;
+}
+.card4{
+    border-style: solid;
+    margin-left: 20;
+margin-right: 30px;
+background-color: rgb(3, 3, 27);
+ border: none;
+}
+.card5{
+    border-style: solid;
+    margin-left: 20;
+    margin-right: 30px;
+background-color: rgb(3, 3, 27);
+ border: none;
+
+}
+.card6{
+    border-style: solid;
+    margin-left: 20;
+    margin-right: 30px;
+    background-color: rgb(3, 3, 27);
+ border: none;
+}
+
+.nav7{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px; 
+}
+.loo7{
+    color: #fff;
+    padding-right: 300px; 
+
+}
+.link7 a{
+margin: 20px; 
+padding: 0;
+gap:  5px;
+text-decoration: none;
+color: aliceblue;
+}
+
+.imm{
+    width: 100%;
+    height: 500px;
+    background-image: url("hero1.png.jpg");
+    color: #fff;
+    text-align: left;
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+padding-top: 30px;
+background-position: top center;
+}
+.main_carddd{
+ display:flex;
+margin-right: 150px;
+}
+.ccc{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 5px;
+}
+.card7{
+margin-right: 40px;
+width: 320px;
+height: 140px;
+ border-style: solid; 
+ border-radius: 20px;
+ background-color: rgb(3, 3, 27);
+ border: none;
+ 
+}
+.card8{
+    margin-right: 40px;
+width: 320px;
+height: 140px;
+ border-style: solid; 
+ border-radius: 20px;
+ background-color: rgb(3, 3, 27);
+ border: none;
+ 
+
+}
+.card9{
+    margin-right: 40px;
+width: 320px;
+height: 140px;
+ border-style: solid; 
+ border-radius: 40px;
+ background-color: rgb(3, 3, 27);
+ border: none;
+}
+.card10{
+    margin-right: 40px;
+width: 320px;
+height: 140px;
+ border-style: solid; 
+ border-radius: 40px;
+ background-color: rgb(3, 3, 27);
+ border: none;
+
+}
+.card11{
+    margin-right: 80px;
+width: 495px;
+height: 290px;
+ border-style: solid; 
+ border-radius: 20px;
+ background-color: rgb(3, 3, 27);
+ border: none;
+}
+.card-end{
+display: flex;
+}
+.card12{
+border-style: solid;
+    margin-left: 20;
+margin-right: 30px;
+border: none;
+background-color: rgb(1, 1, 30);
+}
+.card13{
+border-style: solid;
+    margin-left: 20;
+margin-right: 30px;
+border: none;
+background-color: rgb(1, 1, 26);
+}
+.card14{
+border-style: solid;
+    margin-left: 20;
+margin-right: 30px;
+border: none;
+background-color: rgb(1, 1, 29);
+}
